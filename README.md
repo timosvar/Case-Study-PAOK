@@ -24,7 +24,7 @@ The report includes several key performance indicators (KPIs) and visualizations
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/timosvar/PAOK-Case-Study.git
+git clone https://github.com/timosvar/Case-Study-PAOK.git
 ```
 
 2. Open the .pbix file with Power BI Desktop.
